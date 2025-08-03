@@ -1,0 +1,166 @@
+body {
+  font-family: "Poppins", sans-serif;
+  color: #0f0f0f;
+}
+
+.navbar {
+  padding: 25px 150px;
+}
+
+.footer-section {
+  padding: 25px 80px;
+}
+
+.nav-item {
+  color: #0f0f0f !important;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+.hero-section {
+  padding: 25px 80px;
+}
+
+.text-welcome {
+  color: #ffa750;
+}
+
+.buttons {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  border-radius: 25px;
+  padding: 10px 25px;
+}
+
+.buttons:hover {
+  background-color: #ffffff;
+  color: #ffa750;
+  border: 1px solid #ffa750;
+}
+
+.about-section {
+  padding: 40px 80px;
+}
+
+.work-section {
+  padding: 40px 80px;
+}
+
+.personal-section {
+  padding: 40px 80px;
+}
+
+.custom-divider {
+  border-right: 2px solid #ffa750;
+}
+
+.work-card {
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.2s ease;
+  text-align: center;
+}
+
+.work-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.work-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.card-button {
+  background-color: #ffa750;
+  color: #ffffff;
+  border-radius: 50px;
+}
+
+.card-button:hover {
+  border: 1px solid #0f0f0f;
+  background-color: #ffa750;
+  color: #ffffff;
+}
+
+.personal-card {
+  border-radius: 5px;
+}
+
+.personal-card img {
+  width: 100%;
+  border-radius: 5px 5px 0 0;
+}
+
+.card-body {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  border-radius: 0 0 5px 5px;
+}
+
+.hobby-box {
+  border: 1px solid #ffa750;
+  border-radius: 5px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+}
+
+.fa-envelope {
+  color: #2540ef;
+}
+
+.fa-phone {
+  color: #39ce2b;
+}
+
+.fa-map-marker-alt {
+  color: #c71818;
+}
+
+.social-icon {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s ease;
+  margin-left: 10px;
+}
+
+.social-icon:hover {
+  transform: scale(1.2);
+}
+
+.social-icon-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (max-width: 767px) {
+  .navbar {
+    padding: 25px 50px;
+  }
+
+  .hero-section {
+    padding: 10px 10px;
+  }
+
+  .custom-divider {
+    border-right: 0px solid #ffa750;
+  }
+
+  .about-section {
+    padding: 20px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .buttons {
+    margin-bottom: 10px;
+  }
+}
