@@ -157,6 +157,18 @@ footer {
   .about-section {
     padding: 20px;
   }
+
+  .work-section {
+    padding: 20px;
+  }
+
+  .personal-section {
+    padding: 20px;
+  }
+
+  .footer-section {
+    padding: 25px;
+  }
 }
 
 @media (min-width: 768px) and (max-width: 1023px) {
